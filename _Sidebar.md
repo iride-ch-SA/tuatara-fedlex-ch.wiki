@@ -1,0 +1,3 @@
+- [Home](Home)
+- [doc-lint](doc-lint)
+- [CHANGELOG](https://github.com/iride-ch-SA/tuatara-fedlex-ch/blob/main/CHANGELOG.md)
